@@ -1,0 +1,6 @@
+{
+  "name": "Planner To-Do List",
+  "description": "ระบบจัดการงาน ปฏิทิน เป้าหมาย โปรเจกต์ และ Weekly Planner พร้อมระบบบันทึกข้อมูล Firebase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
